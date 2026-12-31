@@ -1,2 +1,2 @@
 # event-mangement-system-
-A web based event mangenment system to mange events and user registretion
+A web based event mangement system to mange events and user registretion
